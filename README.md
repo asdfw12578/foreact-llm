@@ -1,6 +1,6 @@
 ﻿# ForeAct-LLM
 
-implementation of Anonymous implementation for long-term action anticipation.
+Official implementation of “Foresee the Unseen: Enhancing Boundary Visual Cues for Long-Term Action Anticipation with Large Language Models” (AAAI 2027).
 <p align="center">
   <img src="assets/framework.png" width="95%" alt="ForeAct-LLM framework">
 </p>
